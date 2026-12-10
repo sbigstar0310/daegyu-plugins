@@ -10,7 +10,7 @@ Personal Claude Code plugins by [@sbigstar0310](https://github.com/sbigstar0310)
 | `progress` | Live status of long-running jobs — ETA-first, discovered from tmux/logs/GPU |
 | `pptx-deck` | Design-aligned `.pptx` deck builder with faithful PNG previews |
 | `mobile-qa` | Parallel iOS + Android GUI QA subagents for React Native / Expo apps |
-| `work-style` | Working style injected at every session start and reminded every prompt — main session keeps the conversation flowing, slow work goes to the background, independent work runs in parallel subagents |
+| `work-style` | Working style injected at every session start and reminded every prompt — main session keeps the conversation flowing, slow work goes to the background, independent work runs in parallel subagents, subagents get a brief (not a fork) and one task each, every reply is understood in one reading |
 | `lecture-capture` | Record a Zoom lecture on macOS — system audio tap (works with AirPods), Zoom-window-only video, live Korean Whisper transcription, structured lecture notes |
 
 ## Install
